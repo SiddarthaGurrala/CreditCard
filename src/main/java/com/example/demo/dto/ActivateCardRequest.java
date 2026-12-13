@@ -1,0 +1,20 @@
+package com.example.demo.dto;
+
+import jakarta.validation.constraints.Pattern;
+
+public class ActivateCardRequest {
+
+    @Pattern(
+        regexp = "^[0-9]{4}$",
+        message = "PIN must contain exactly 4 digits"
+    )
+    private String pin;
+
+    public String getPin() {
+        return pin;
+    }
+
+    public void setPin(String pin) {
+        this.pin = pin;
+    }
+}
