@@ -1,4 +1,3 @@
-
 package com.example.demo.config;
 
 import io.swagger.v3.oas.models.OpenAPI;
@@ -15,7 +14,7 @@ public class OpenApiConfig {
     public OpenAPI customOpenAPI() {
         return new OpenAPI()
                 .servers(List.of(
-                        new Server().url("/proxy/8081")
+                        new Server().url("http://localhost:8080")
                 ));
     }
 }
